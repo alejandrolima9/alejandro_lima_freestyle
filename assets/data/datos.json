@@ -1,0 +1,164 @@
+{
+  "sedes": [
+    {
+      "id": "sede-monoblock-umsa",
+      "nombre": "Monoblock de la UMSA",
+      "zona": "Sopocachi / Centro",
+      "horario": "15:30 - 19:30",
+      "coordenadas": {
+        "lat": -16.504722,
+        "lng": -68.129722
+      }
+    },
+    {
+      "id": "sede-el-prado",
+      "nombre": "El Prado",
+      "zona": "Centro",
+      "horario": "16:00 - 20:00",
+      "coordenadas": {
+        "lat": -16.503889,
+        "lng": -68.131111
+      }
+    },
+    {
+      "id": "sede-san-francisco",
+      "nombre": "Plaza San Francisco",
+      "zona": "Centro",
+      "horario": "15:00 - 19:30",
+      "coordenadas": {
+        "lat": -16.496111,
+        "lng": -68.137222
+      }
+    }
+  ],
+  "mcs": [
+    {
+      "id": "mc-zenda",
+      "aka": "MC Zenda",
+      "foto": "assets/images/mc zenda.png",
+      "edad": 21,
+      "victorias": 9,
+      "puntos": 1480,
+      "estadisticas": {
+        "flow": 8.7,
+        "metrica": 8.5,
+        "punchline": 8.9
+      }
+    },
+    {
+      "id": "mc-crispa",
+      "aka": "Crispa",
+      "foto": "assets/images/crispa.png",
+      "edad": 22,
+      "victorias": 8,
+      "puntos": 1410,
+      "estadisticas": {
+        "flow": 8.4,
+        "metrica": 8.8,
+        "punchline": 8.3
+      }
+    },
+    {
+      "id": "mc-armamente",
+      "aka": "Armamente",
+      "foto": "assets/images/armamente.png",
+      "edad": 23,
+      "victorias": 7,
+      "puntos": 1345,
+      "estadisticas": {
+        "flow": 8.6,
+        "metrica": 8.1,
+        "punchline": 8.5
+      }
+    },
+    {
+      "id": "mc-checho",
+      "aka": "Checho",
+      "edad": 20,
+      "victorias": 6,
+      "puntos": 1270,
+      "estadisticas": {
+        "flow": 8.2,
+        "metrica": 8.4,
+        "punchline": 8.0
+      }
+    }
+  ],
+  "eventos": [
+    {
+      "id": "evt-fecha-05",
+      "titulo": "Liga Freestyle LPZ · Fecha 5",
+      "sede_id": "sede-san-francisco",
+      "fecha": "2026-11-15",
+      "hora": "16:00",
+      "estado": "Finalizado",
+      "formato": "Eliminatoria a 16 · 4x4 y temática"
+    },
+    {
+      "id": "evt-torneo-centro",
+      "titulo": "Torneo Abierto Centro",
+      "sede_id": "sede-el-prado",
+      "fecha": "2026-12-12",
+      "hora": "16:30",
+      "estado": "Programado",
+      "formato": "Grupos y semifinales · Mic abierto"
+    },
+    {
+      "id": "evt-jornada-umsa",
+      "titulo": "Jornada Universitaria · Fecha 6",
+      "sede_id": "sede-monoblock-umsa",
+      "fecha": "2026-12-20",
+      "hora": "15:30",
+      "estado": "Programado",
+      "formato": "Exhibición y 1vs1 a tres rounds"
+    }
+  ],
+  "batallas_registradas": [
+    {
+      "id": "bat-001",
+      "evento_id": "evt-fecha-05",
+      "fecha": "2026-11-15",
+      "mc_1": {
+        "mc_id": "mc-zenda",
+        "puntajes": {
+          "flow": 8.8,
+          "metrica": 8.6,
+          "punchline": 9.1
+        }
+      },
+      "mc_2": {
+        "mc_id": "mc-crispa",
+        "puntajes": {
+          "flow": 8.4,
+          "metrica": 8.7,
+          "punchline": 8.2
+        }
+      },
+      "ganador_id": "mc-zenda",
+      "observaciones_jurado": "MC Zenda cerró con remates contundentes en el tercer round y mantuvo mejor adaptación al beat."
+    },
+    {
+      "id": "bat-002",
+      "evento_id": "evt-fecha-05",
+      "fecha": "2026-11-15",
+      "mc_1": {
+        "mc_id": "mc-armamente",
+        "puntajes": {
+          "flow": 8.5,
+          "metrica": 8.0,
+          "punchline": 8.4
+        }
+      },
+      "mc_2": {
+        "mc_id": "mc-checho",
+        "puntajes": {
+          "flow": 8.1,
+          "metrica": 8.3,
+          "punchline": 7.9
+        }
+      },
+      "ganador_id": "mc-armamente",
+      "observaciones_jurado": "Armamente dominó la respuesta rápida y la proyección escénica frente a una métrica limpia de Checho."
+    }
+  ]
+}

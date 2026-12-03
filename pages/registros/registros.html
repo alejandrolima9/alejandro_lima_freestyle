@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registros · Ranking Freestyle La Paz</title>
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <script src="../../assets/js/functions.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="site-header">
+            <div class="header-left">
+                <a href="../../index.html" class="logo">RFLP</a>
+                <span class="divider" aria-hidden="true"></span>
+
+                <nav class="main-navigation" aria-label="Navegación principal">
+                    <ul class="main-menu">
+                        <li class="menu-item">
+                            <a href="../../index.html">Inicio</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="../../pages/ranking/ranking.html">Ranking</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="../../pages/eventos/eventos.html">Eventos</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="../../pages/registros/registros.html" class="is-active" aria-current="page">Registros</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <a href="../../pages/perfil/perfil.html" class="profile-link" aria-label="Perfil de usuario">
+                Perfil
+            </a>
+        </header>
+
+        <main class="main-content">
+
+            <section class="register-section">
+                <header class="section-header">
+                    <h2>Registros</h2>
+                    <p>Guarda un evento nuevo o el resultado técnico de una batalla.</p>
+                </header>
+
+                <input type="search" class="search-input" id="buscar" placeholder="Buscar en tus registros" aria-label="Buscar en tus registros">
+
+                <div class="registros-layout">
+
+                    <div class="form-panel">
+
+                        <div class="tabs" role="tablist">
+                            <button class="tab" type="button" role="tab" data-tab="evento" aria-selected="true">Evento</button>
+                            <button class="tab" type="button" role="tab" data-tab="batalla" aria-selected="false">Batalla</button>
+                        </div>
+
+                        <form class="form-card" id="form-evento">
+                            <h3>Registrar evento</h3>
+                            <label>Nombre <input name="nombre" placeholder="Batalla · Fecha 5" required></label>
+                            <label>Zona <select name="zona" id="select-zona" required></select></label>
+                            <div class="map-preview" id="map-preview"></div>
+                            <label>Lugar <input name="lugar" placeholder="Plaza..." required></label>
+                            <div class="form-row">
+                                <label>Fecha <input type="date" name="fecha" required></label>
+                                <label>Hora <input type="time" name="hora" required></label>
+                            </div>
+                            <label>Formato <input name="formato" placeholder="Eliminatoria a 16 · Mic abierto"></label>
+                            <div class="form-row">
+                                <label>Entrada <input name="entrada" placeholder="Bs 15 o Gratis"></label>
+                                <label>Cupos <input type="number" min="0" name="cupos" placeholder="16"></label>
+                            </div>
+                            <label>Organiza <input name="organiza" placeholder="Colectivo Rimas"></label>
+                            <label>Descripción <textarea name="descripcion" rows="3"></textarea></label>
+                            <button class="btn btn-primary" type="submit">Guardar evento</button>
+                        </form>
+
+                        <form class="form-card" id="form-batalla" hidden>
+                            <h3>Registrar batalla</h3>
+                            <label>Evento <select name="evento" id="select-evento" required></select></label>
+                            <label>Fecha <input type="date" name="fecha" required></label>
+
+                            <fieldset>
+                                <legend>MC 1</legend>
+                                <label>MC 1 <input name="mc_1" list="lista-mcs" required></label>
+                                <div class="form-row">
+                                    <label>Flow <input type="number" name="mc_1_flow" step="0.1" min="0" max="10" placeholder="0.0" required></label>
+                                    <label>Métrica <input type="number" name="mc_1_metrica" step="0.1" min="0" max="10" placeholder="0.0" required></label>
+                                    <label>Punchline <input type="number" name="mc_1_punchline" step="0.1" min="0" max="10" placeholder="0.0" required></label>
+                                </div>
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>MC 2</legend>
+                                <label>MC 2 <input name="mc_2" list="lista-mcs" required></label>
+                                <div class="form-row">
+                                    <label>Flow <input type="number" name="mc_2_flow" step="0.1" min="0" max="10" placeholder="0.0" required></label>
+                                    <label>Métrica <input type="number" name="mc_2_metrica" step="0.1" min="0" max="10" placeholder="0.0" required></label>
+                                    <label>Punchline <input type="number" name="mc_2_punchline" step="0.1" min="0" max="10" placeholder="0.0" required></label>
+                                </div>
+                            </fieldset>
+
+                            <datalist id="lista-mcs"></datalist>
+
+                            <label>Ganador
+                                <select name="ganador_id" required>
+                                    <option value="mc_1">MC 1</option>
+                                    <option value="mc_2">MC 2</option>
+                                </select>
+                            </label>
+
+                            <label>Observaciones del jurado
+                                <textarea name="observaciones_jurado" rows

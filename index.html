@@ -6,104 +6,126 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ranking Freestyle La Paz</title>
     <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/functions.js" defer></script>
 </head>
 
 <body>
 
-<div class="container">
+    <div class="bg-image" aria-hidden="true"></div>
 
-    <!-- header-->
-    <header class="site-header">
-        <div class="header-left">
-            <a href="#inicio" class="logo">LOGO</a>
-            <span class="divider" aria-hidden="true"></span>
+    <div class="container">
 
-            <nav class="main-navigation" aria-label="Navegación principal">
-                <ul class="main-menu">
-                    <li class="menu-item">
-                        <a href="#inicio" class="is-active">Inicio</a>
-                    </li>
-                    <li class="menu-item">
-                        <a href="#ranking">Ranking</a>
-                    </li>
-                    <li class="menu-item">
-                        <a href="#eventos">Eventos</a>
-                    </li>
-                    <li class="menu-item">
-                        <a href="#registros">Registros</a>
-                    </li>
-                </ul>
-            </nav>
-        </div>
+        <header class="site-header">
+            <div class="header-left">
+                <a href="index.html" class="logo">RFLP</a>
+                <span class="divider" aria-hidden="true"></span>
 
-        <a href="#perfil" class="profile-link" aria-label="Perfil de usuario">
-            
-        </a>
-    </header>
-
-    <!-- main content-->
-    <main class="main-content" id="inicio">
-
-        
-        <section class="hero-section" id="ranking">
-            <header class="section-header">
-                <h1>Ranking Freestyle La Paz</h1>
-            </header>
-
-            <p class="hero-description">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sapien, est
-                felis, sagittis viverra nulla mattis scelerisque. Eget cras integer.
-            </p>
-
-            <a href="#top-3" class="btn btn-primary">Ver top</a>
-        </section>
-
-       
-        <section class="top-ranking-section" id="top-3">
-            <div class="ranking-grid">
-
-                <!-- Top 1 -->
-                <article class="ranking-card">
-                    <div class="card-media">
-                        <span class="badge">Top 1</span>
-                        
-                    </div>
-                    <div class="card-body">
-                        <h2 class="card-title">Nombre</h2>
-                        <a href="#perfil-1" class="btn btn-secondary">Ver perfil</a>
-                    </div>
-                </article>
-
-                <!-- Top 2 -->
-                <article class="ranking-card">
-                    <div class="card-media">
-                        <span class="badge">Top 2</span>
-                        
-                    </div>
-                    <div class="card-body">
-                        <h2 class="card-title">Nombre</h2>
-                        <a href="#perfil-2" class="btn btn-secondary">Ver perfil</a>
-                    </div>
-                </article>
-
-                <!-- Top 3 -->
-                <article class="ranking-card">
-                    <div class="card-media">
-                        <span class="badge">Top 3</span>
-                        
-                    </div>
-                    <div class="card-body">
-                        <h2 class="card-title">Nombre</h2>
-                        <a href="#perfil-3" class="btn btn-secondary">Ver perfil</a>
-                    </div>
-                </article>
-
+                <nav class="main-navigation" aria-label="Navegación principal">
+                    <ul class="main-menu">
+                        <li class="menu-item">
+                            <a href="index.html" class="is-active" aria-current="page">Inicio</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="pages/ranking/ranking.html">Ranking</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="pages/eventos/eventos.html">Eventos</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="pages/registros/registros.html">Registros</a>
+                        </li>
+                    </ul>
+                </nav>
             </div>
-        </section>
 
-    </main>
+            <a href="pages/perfil/perfil.html" class="profile-link" aria-label="Perfil de usuario">
+                Perfil
+            </a>
+        </header>
 
-</div>
+        <main class="main-content" id="inicio">
+
+            <section class="hero-section">
+                <span class="hero-tag">Temporada 2026 · La Paz</span>
+                <h1>Ranking Freestyle La Paz</h1>
+
+                <p class="hero-description" id="detalle-hero">
+                    Plataforma oficial de seguimiento competitivo, puntajes por jornada y batallas en plazas de La Paz.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#top-3" class="btn btn-primary">Ver top 3</a>
+                    <button type="button" class="btn btn-secondary" id="boton-detalle">Ocultar descripción</button>
+                </div>
+            </section>
+
+            <section class="top-ranking-section" id="top-3">
+                <header class="section-header">
+                    <h2>Podio de la temporada</h2>
+                    <p>Los tres competidores con mayor puntaje acumulado en la liga.</p>
+                </header>
+
+                <div class="ranking-grid" id="top-3-grid">
+
+                    <article class="ranking-card">
+                        <div class="card-media">
+                            <span class="badge">Top 1</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">MC Illimani</h3>
+                            <p class="card-victorias">8 victorias</p>
+                            <a href="pages/perfil/perfil.html?mc=mc-Zenda" class="btn btn-secondary">Ver perfil</a>
+                        </div>
+                    </article>
+
+                    <article class="ranking-card">
+                        <div class="card-media">
+                            <span class="badge">Top 2</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">MC Sajama</h3>
+                            <p class="card-victorias">6 victorias</p>
+                            <a href="pages/perfil/perfil.html?mc=Armamente" class="btn btn-secondary">Ver perfil</a>
+                        </div>
+                    </article>
+
+                    <article class="ranking-card">
+                        <div class="card-media">
+                            <span class="badge">Top 3</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">MC Mururata</h3>
+                            <p class="card-victorias">5 victorias</p>
+                            <a href="pages/perfil/perfil.html?mc=Crispa" class="btn btn-secondary">Ver perfil</a>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <section class="events-section" id="eventos-cercanos">
+                <header class="section-header">
+                    <h2>Eventos cercanos</h2>
+                    <p>Las próximas batallas en la ciudad.</p>
+                </header>
+
+                
+
+                <div class="events-list" id="events-list"></div>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 Ranking Freestyle La Paz · La Paz, Bolivia</p>
+            <ul class="footer-links">
+                <li><a href="pages/ranking/ranking.html">Ranking</a></li>
+                <li><a href="pages/eventos/eventos.html">Eventos</a></li>
+                <li><a href="pages/registros/registros.html">Registros</a></li>
+            </ul>
+        </footer>
+
+    </div>
 
 </body>
 

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil · Ranking Freestyle La Paz</title>
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <script src="../../assets/js/functions.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="site-header">
+            <div class="header-left">
+                <a href="../../index.html" class="logo">RFLP</a>
+                <span class="divider" aria-hidden="true"></span>
+
+                <nav class="main-navigation" aria-label="Navegación principal">
+                    <ul class="main-menu">
+                        <li class="menu-item">
+                            <a href="../../index.html">Inicio</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="../../pages/ranking/ranking.html">Ranking</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="../../pages/eventos/eventos.html">Eventos</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="../../pages/registros/registros.html">Registros</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <a href="../../pages/perfil/perfil.html" class="profile-link is-active" aria-label="Perfil de usuario">
+                Perfil
+            </a>
+        </header>
+
+        <main class="main-content">
+
+            <section class="profile-section">
+                <header class="section-header">
+                    <h2 id="perfil-titulo">Mi perfil</h2>
+                </header>
+
+                <form class="form-card" id="form-alias" hidden>
+                    <h3>Tu alias de MC</h3>
+                    <label>Alias <input name="alias" required></label>
+                    <button class="btn btn-primary" type="submit">Guardar alias</button>
+                </form>
+
+                <div id="perfil-contenido"></div>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 Ranking Freestyle La Paz · La Paz, Bolivia</p>
+            <ul class="footer-links">
+                <li><a href="../../pages/ranking/ranking.html">Ranking</a></li>
+                <li><a href="../../pages/eventos/eventos.html">Eventos</a></li>
+                <li><a href="../../pages/registros/registros.html">Registros</a></li>
+            </ul>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
